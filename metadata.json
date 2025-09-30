@@ -1,0 +1,5 @@
+{
+  "name": "Coin Toss Eliminator",
+  "description": "A web application that simulates a coin toss tournament. Participants are eliminated each round based on a fair coin toss until only one winner remains. Users can rewind through the rounds to see the progression.",
+  "requestFramePermissions": []
+}
